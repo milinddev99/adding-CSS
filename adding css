@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Adding css</title>
+    <link rel="stylesheet" href="/styles.css"/>
+</head>
+<body>
+<h1>Three methods of adding css</h1>
+</body>
+
+</html>
+
+<!---->
+  <!-- Create 3 links to the 3 webpages : inline  internal , external -->
+  <h2>Inline css</h2>
+  <h3>Internal css</h3>
+  <h4>External css</h4>
+  <hr>
+  <h1 style="color: blue; text-align: center;">This is an inline css example</h1>
+
+
+  <h2 style="color: red; text-align: center;">This is an inline css example</h2>
+  <h3 style="color: green; text-align: center;">This is an inline css example</h3>
+  <h4 style="color: purple; text-align: center;">This is an inline css example</h4>
+  <hr>
+  <h1>This is an internal css example</h1>
+  <h2>This is an internal css example</h2>
+  <h3>This is an internal css example</h3>
+  <h4>This is an internal css example</h4>
